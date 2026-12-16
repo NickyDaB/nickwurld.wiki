@@ -21,4 +21,4 @@ One of the parts of my wurld.
 
 I'm developing a food journal web app thingy. It helps me track my food. It helps me personally supplement and achieve my fitness and nutrition goals.
 
-For the food journal wiki go here: []()
+For the food journal wiki go here: [Food Journal Wiki](https://github.com/NickyDaB/nickwurld/wiki/fj-home)
